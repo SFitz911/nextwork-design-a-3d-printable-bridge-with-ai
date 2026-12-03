@@ -1,0 +1,59 @@
+{
+ "rows": [
+  {
+   "plate": 1,
+   "grams": 46.08,
+   "time": "58m 0s",
+   "seconds": 3480,
+   "extents": "X 25.2-154.8, Y 20.2-159.8, Zmax 8.04",
+   "inside": true
+  },
+  {
+   "plate": 2,
+   "grams": 45.85,
+   "time": "1h 0m 10s",
+   "seconds": 3610,
+   "extents": "X 25.2-154.8, Y 20.2-159.8, Zmax 8.04",
+   "inside": true
+  },
+  {
+   "plate": 3,
+   "grams": 45.85,
+   "time": "1h 0m 10s",
+   "seconds": 3610,
+   "extents": "X 25.2-154.8, Y 20.2-159.8, Zmax 8.04",
+   "inside": true
+  },
+  {
+   "plate": 4,
+   "grams": 45.85,
+   "time": "1h 0m 10s",
+   "seconds": 3610,
+   "extents": "X 25.2-154.8, Y 20.2-159.8, Zmax 8.04",
+   "inside": true
+  },
+  {
+   "plate": 5,
+   "grams": 44.6,
+   "time": "57m 26s",
+   "seconds": 3446,
+   "extents": "X 29.2-150.8, Y 20.2-159.8, Zmax 8.04",
+   "inside": true
+  },
+  {
+   "plate": 6,
+   "grams": 47.8,
+   "time": "1h 1m 3s",
+   "seconds": 3663,
+   "extents": "X 13.2-166.8, Y 35.2-144.8, Zmax 10.00",
+   "inside": true
+  }
+ ],
+ "total_g": 276.03,
+ "total_s": 21419,
+ "verdicts": {
+  "build volume": true,
+  "mass < 500 g": true,
+  "time < 18 h": true
+ }
+}

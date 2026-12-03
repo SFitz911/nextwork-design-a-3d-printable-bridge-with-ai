@@ -1,0 +1,9 @@
+$ python3 tools/fit_check.py stl/*.stl
+part                 X mm     Y mm     Z mm  volume cm3  fits 180^3 as exported
+concept             609.6     80.0     65.0      352.62  FAIL
+crossbeam            10.0     80.0     10.0        7.18  PASS
+end_panel           121.9     65.0      8.0       34.98  PASS
+fit_coupon           60.0     20.0      6.0        4.76  PASS
+middle_panel        129.9     65.0      8.0       35.62  PASS
+start_panel         129.9     65.0      8.0       36.37  PASS
+printable parts all fit: PASS

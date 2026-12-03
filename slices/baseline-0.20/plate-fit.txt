@@ -1,0 +1,8 @@
+part                 X mm     Y mm     Z mm  volume cm3  fits 180^3 as exported
+plate1              129.9    140.0      8.0       72.73  PASS
+plate2              129.9    140.0      8.0       71.23  PASS
+plate3              129.9    140.0      8.0       71.23  PASS
+plate4              129.9    140.0      8.0       71.23  PASS
+plate5              121.9    140.0      8.0       69.95  PASS
+plate6              154.0    110.0     10.0       76.61  PASS
+printable parts all fit: PASS

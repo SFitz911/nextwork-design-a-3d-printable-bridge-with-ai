@@ -1,0 +1,18 @@
+$ rm -rf plates && bash tools/export_all.sh >/dev/null && python3 tools/fit_check.py stl/start_panel.stl stl/middle_panel.stl stl/end_panel.stl stl/crossbeam.stl stl/fit_coupon.stl && bash tools/slice_plates.sh slicer/a1mini-pla-0.20.ini /tmp/bridge-verify-020 | tail -5 && bash tools/slice_plates.sh slicer/a1mini-pla-0.20.ini /tmp/bridge-verify-028 --layer-height 0.28 >/dev/null && python3 tools/compare_presets.py /tmp/bridge-verify-020 /tmp/bridge-verify-028 | tail -2 && rm -rf plates stl/preview.stl /tmp/bridge-verify-0*
+
+part                 X mm     Y mm     Z mm  volume cm3  fits 180^3 as exported
+start_panel         129.9     65.0      8.0       36.37  PASS
+middle_panel        129.9     65.0      8.0       35.62  PASS
+end_panel           121.9     65.0      8.0       34.98  PASS
+crossbeam            10.0     80.0     10.0        7.18  PASS
+fit_coupon           60.0     20.0      6.0        4.76  PASS
+printable parts all fit: PASS
+
+- build volume: **PASS**
+- mass < 500 g: **PASS**
+- time < 18 h: **PASS**
+- 100-pound centered load: **UNVERIFIED target** (slicing proves manufacturability only; physical, supervised load testing is required before any capacity claim).
+Time saving: 8.8% (target >= 10%). Mass change: +8.5%.
+Secret mission verdict: **FAIL**. Geometry unchanged: the same six plate STLs were sliced; only layer height changed.
+
+[exit code 0]
